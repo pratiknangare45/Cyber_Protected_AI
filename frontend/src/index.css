@@ -1,0 +1,70 @@
+@import "tailwindcss";
+/*{
+  padding: 0;
+  margin: 0;
+} */
+
+@theme {
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --color-bg: #060b14;
+  --color-bg-soft: #0a1120;
+  --color-panel: #0c1626;
+  --color-border: #16263c;
+  --color-cyan: #22d3ee;
+  --color-cyan-deep: #0891b2;
+  --color-blue: #3b82f6;
+  --color-ink: #e7eefc;
+  --color-muted: #8ea3c2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes float-node {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0px); }
+  50% { transform: translate(-50%, -50%) translateY(-8px); }
+}
+
+@keyframes shield-breathe {
+  0%, 100% { filter: drop-shadow(0 0 18px rgba(34,211,238,0.55)) drop-shadow(0 0 40px rgba(34,211,238,0.25)); }
+  50% { filter: drop-shadow(0 0 28px rgba(34,211,238,0.85)) drop-shadow(0 0 60px rgba(34,211,238,0.4)); }
+}
+
+@keyframes scan-sweep {
+  0% { transform: translateY(-110%); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(110%); opacity: 0; }
+}
+
+@keyframes dash-flow {
+  to { stroke-dashoffset: -40; }
+}
+
+@keyframes core-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.6); opacity: 0.4; }
+}
+
+@keyframes ring-pulse {
+  0% { transform: scale(0.85); opacity: 0.6; }
+  100% { transform: scale(1.15); opacity: 0; }
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

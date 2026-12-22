@@ -1,0 +1,14 @@
+# ML models and large datasets
+*.safetensors
+backend/cyberprotected-backend/detection/ml/*Dataset.csv
+
+# Environment secrets
+.env
+**/.env
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local database
+db.sqlite3
